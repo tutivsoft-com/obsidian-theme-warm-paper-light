@@ -1,0 +1,12 @@
+{
+  "id": "warm-paper-light",
+  "name": "Warm Paper Light",
+  "version": "3.7.3",
+  "published_version": "3.7.2",
+  "published": false,
+  "tests": 4,
+  "command": "python -B -m unittest discover -s tests -v",
+  "warning_patterns": 0,
+  "result": "Passed",
+  "checked_at": "2026-12-04T18:21:46.014908+00:00"
+}

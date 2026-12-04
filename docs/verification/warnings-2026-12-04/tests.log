@@ -1,0 +1,9 @@
+test_dark_and_unset_schemes_keep_host_styles (test_theme.ThemeTests.test_dark_and_unset_schemes_keep_host_styles) ... ok
+test_installation_files_and_manifest (test_theme.ThemeTests.test_installation_files_and_manifest) ... ok
+test_light_focus_outline_and_editor_padding (test_theme.ThemeTests.test_light_focus_outline_and_editor_padding) ... ok
+test_light_theme_styles_surfaces_and_bullets (test_theme.ThemeTests.test_light_theme_styles_surfaces_and_bullets) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK
