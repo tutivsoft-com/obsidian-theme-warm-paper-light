@@ -5,10 +5,58 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "37111ddf28fb20fc41d552a0f5a8b413e6dd21cda526de99631411fd1592e950",
+    "manifest.json": "aab3d8b50c3757cd6c67805caac3c92f839508681e181357d64769091498a95c",
     "theme.css": "24686c99375dcfd09f55ae103c9e03e55fe28d11cb486565418ebc2dde4f1090"
   },
   "checked_at": "2026-12-04T17:26:38.557903+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "warm-paper-light",
+    "sha": "6c50d1b09d3daa75a3680db5597b156e2b0eea61",
+    "ref": "6c50d1b09d3daa75a3680db5597b156e2b0eea61",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:16.873Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-warm-paper-light/releases/tag/3.7.2",
+  "public_tag": "3.7.2",
+  "public_candidate_commit": "6c50d1b09d3daa75a3680db5597b156e2b0eea61",
+  "github_published_at": "2026-12-04T17:41:45Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "aab3d8b50c3757cd6c67805caac3c92f839508681e181357d64769091498a95c",
+    "theme.css": "24686c99375dcfd09f55ae103c9e03e55fe28d11cb486565418ebc2dde4f1090"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:51.266927+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/warm-paper-light",
+    "version": "3.7.2",
+    "observed_at": "2026-12-04T17:54:54.701Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:31.816Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "warm-paper-light",
+    "version": "3.7.2",
+    "sha": "6c50d1b09d3daa75a3680db5597b156e2b0eea61",
+    "status": "Completed",
+    "currentVersion": "3.7.2",
+    "observedAt": "2026-12-04T17:50:04.138Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/warm-paper-light",
+  "community_publication_confirmed": true
 }
