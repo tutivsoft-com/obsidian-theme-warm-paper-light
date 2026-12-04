@@ -1,0 +1,14 @@
+{
+  "name": "Warm Paper Light",
+  "version": "3.7.2",
+  "repository": "tutivsoft-com/obsidian-theme-warm-paper-light",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "37111ddf28fb20fc41d552a0f5a8b413e6dd21cda526de99631411fd1592e950",
+    "theme.css": "24686c99375dcfd09f55ae103c9e03e55fe28d11cb486565418ebc2dde4f1090"
+  },
+  "checked_at": "2026-12-04T17:26:38.557903+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
