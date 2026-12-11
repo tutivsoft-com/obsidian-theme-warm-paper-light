@@ -2,7 +2,7 @@
 
 A light Obsidian theme with neutral cream surfaces, dark text and restrained colours.
 
-Warm Paper Light supports the Light base colour scheme and requires Obsidian 1.15.1 or later. The [theme manifest](manifest.json) records the current source version.
+Warm Paper Light supports the Light base colour scheme and requires Obsidian 1.15.1 or later. The [installation manifest](manifest.json) records the published version.
 
 ## Preview
 
