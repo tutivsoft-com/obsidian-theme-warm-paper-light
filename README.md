@@ -23,7 +23,7 @@ python -m pip install cssselect2 tinycss2
 python -B -m unittest discover -s tests
 ```
 
-See the [desktop UI verification](docs/testing/obsidian-ui-2026-11-24/README.md) for the test results and screenshots.
+See the [desktop and mobile browser checks](docs/testing/browser-2026-12-17/README.md) for both versions and the [desktop UI verification](docs/testing/obsidian-ui-2026-11-24/README.md) for the test results and screenshots.
 
 See the [original design plan](PLAN.md). [MIT license](LICENSE).
 
